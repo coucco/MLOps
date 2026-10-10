@@ -1,0 +1,6 @@
+[submodule "hw1"]
+	path = hw1
+	url = git@github.com:coucco/hw1_MLOps.git
+[submodule "hw2"]
+	path = hw2
+	url = git@github.com:coucco/hw2_MLOps.git
