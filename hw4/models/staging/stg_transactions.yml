@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    description: "Очищенный и нормализованный слой транзакций. Одна строка соответствует одной транзакции."
+    columns:
+      - name: transaction_time
+        description: "Время транзакции."
+        tests: [not_null]
+      - name: transaction_date
+        description: "Календарная дата транзакции."
+        tests: [not_null]
+      - name: merchant
+        description: "Мерчант."
+        tests: [not_null]
+      - name: category
+        description: "Категория транзакции."
+        tests: [not_null]
+      - name: amount
+        description: "Сумма транзакции в исходной валюте датасета."
+        tests: [not_null]
+      - name: is_fraud
+        description: "Бинарный признак фрода."
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+      - name: amount_bucket
+        description: "Сегмент суммы, рассчитанный макросом amount_bucket."

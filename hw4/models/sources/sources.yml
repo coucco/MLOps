@@ -1,0 +1,36 @@
+version: 2
+
+sources:
+  - name: transactions_raw
+    database: transactions_db
+    schema: transactions_db
+    tables:
+      - name: transactions
+        description: "Сырые транзакции из домашнего задания по ClickHouse."
+        columns:
+          - name: transaction_time
+            description: "Время совершения транзакции."
+          - name: merch
+            description: "Идентификатор или название мерчанта."
+          - name: cat_id
+            description: "Категория транзакции."
+          - name: amount
+            description: "Сумма транзакции."
+          - name: name_1
+            description: "Имя клиента."
+          - name: name_2
+            description: "Фамилия клиента."
+          - name: gender
+            description: "Пол клиента."
+          - name: us_state
+            description: "Штат США."
+          - name: lat
+            description: "Широта клиента."
+          - name: lon
+            description: "Долгота клиента."
+          - name: merchant_lat
+            description: "Широта мерчанта."
+          - name: merchant_lon
+            description: "Долгота мерчанта."
+          - name: target
+            description: "Признак фрода: 1 — мошенническая транзакция."

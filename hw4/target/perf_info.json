@@ -1,0 +1,79 @@
+{
+    "path_count": 324,
+    "parsed_path_count": 324,
+    "static_analysis_path_count": 7,
+    "static_analysis_parsed_path_count": 6,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.03657200800080318,
+    "load_macros_elapsed": 1.521028147000834,
+    "parse_project_elapsed": 1.0256647819987847,
+    "patch_sources_elapsed": 0.023414771001625923,
+    "process_manifest_elapsed": 0.059502627000256325,
+    "load_all_elapsed": 2.7604578609989403,
+    "projects": [
+        {
+            "project_name": "transactions_analytics",
+            "elapsed": 1.021141114000784,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.2769153709996317,
+                    "parsed_path_count": 7
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.11643945300056657,
+                    "parsed_path_count": 3
+                },
+                {
+                    "parser": "seed",
+                    "elapsed": 0.14206139499947312,
+                    "parsed_path_count": 1
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.48463272000117286,
+                    "parsed_path_count": 4
+                }
+            ],
+            "parsed_path_count": 15
+        },
+        {
+            "project_name": "dbt_clickhouse",
+            "elapsed": 0.0008271149999927729,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0.0010506750004424248,
+            "parsers": [
+                {
+                    "parser": "doc",
+                    "elapsed": 0.00016848099949129391,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        },
+        {
+            "project_name": "dbt_utils",
+            "elapsed": 0.0008977310008049244,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_expectations",
+            "elapsed": 0.0007698779991187621,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt_date",
+            "elapsed": 0.0008617820021754596,
+            "parsers": [],
+            "parsed_path_count": 0
+        }
+    ]
+}

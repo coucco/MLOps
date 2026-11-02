@@ -1,0 +1,26 @@
+
+    
+    
+    
+    create table `analytics`.`states` 
+   ("state" String)
+    
+  engine = MergeTree()
+    
+      order by (tuple())
+    
+  ;
+    -- dbt seed --
+    
+  
+  
+
+  
+    
+
+    
+  
+
+
+;
+  
